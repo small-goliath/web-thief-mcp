@@ -1,0 +1,26 @@
+{
+  "name": "web-thief-mcp",
+  "version": "1.0.0",
+  "description": "Token-efficient web content extraction MCP server",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "web-thief-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "@mozilla/readability": "^0.5.0",
+    "cheerio": "^1.0.0",
+    "jsdom": "^26.1.0"
+  },
+  "devDependencies": {
+    "@types/jsdom": "^21.1.7",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
